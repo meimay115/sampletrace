@@ -1,7 +1,9 @@
 # SampleTrace
 
 *This is made by Claude and I only gave it some ideas.*
+
 *Please consider this if you're vibecoding hater.*
+
 *Some parts may still have weird bugs. Please let me know if you find any.*
 
 Turn a finished song and its FL Studio project into a sample breakdown video.
