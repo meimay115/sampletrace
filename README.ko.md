@@ -192,4 +192,4 @@ SampleTrace의 코드는 [MIT 라이선스](LICENSE)입니다. 아래의 ffmpeg,
 
 - **ffmpeg 6.1.1과 x264:** GPL 2 이상. 따로 켜지는 프로그램으로만 부릅니다. 전문은 `COPYING.GPLv2`, 만든 방법은 `ffmpeg-build.sh`에, 원본 소스는 `ffmpeg-source.zip`에 있습니다(우분투 24.04의 ffmpeg 6.1.1-3ubuntu5, x264 0.164.3108, zlib 1.3 원본 소스를 고치지 않고 씀).
 - **글꼴 Archivo, DM Mono, Noto Sans CJK(크기를 줄인 것):** SIL Open Font License 1.1 전문은 `assets/fonts`에 있습니다.
-- **Rust와 JavaScript 라이브러리:** `THIRD_PARTY_LICENSES.txt`에 모았습니다.
+- **Rust와 JavaScript 라이브러리:** `THIRD_PARTY_NOTICES.txt`에 모았습니다.

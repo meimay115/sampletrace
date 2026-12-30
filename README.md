@@ -91,6 +91,6 @@ SampleTrace's own code is under the [MIT License](LICENSE). ffmpeg, x264, the fo
 
 - **ffmpeg 6.1.1 and x264** are in the release zips under the GPL, version 2 or later. SampleTrace runs ffmpeg as a separate program. The source code is in `ffmpeg-source.zip` on the release page, and `ffmpeg-build.sh` is the script that built it.
 - **Archivo, DM Mono and Noto Sans CJK** (cut down to the parts used here) are under the SIL Open Font License 1.1. The license texts are in `assets/fonts`.
-- The licenses of the Rust and JavaScript libraries are in `THIRD_PARTY_LICENSES.txt`.
+- The licenses of the Rust and JavaScript libraries are in `THIRD_PARTY_NOTICES.txt`.
 
 SampleTrace is not affiliated with Image-Line. FL Studio is a trademark of Image-Line.
