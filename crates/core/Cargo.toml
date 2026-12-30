@@ -1,0 +1,24 @@
+[package]
+name = "sampletrace-core"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+description = "SampleTrace - flp 읽기, 분석"
+
+[dependencies]
+regex = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+zip = { version = "2", default-features = false, features = ["deflate"] }
+encoding_rs = "0.8"
+unicode-normalization = "0.1"
+rustybuzz = "0.20"
+tiny-skia = { version = "0.11", default-features = false, features = ["std", "simd"] }
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "bmp"] }
+
+[features]
+testkit = []
+
+[[example]]
+name = "make_test_song"
+required-features = ["testkit"]

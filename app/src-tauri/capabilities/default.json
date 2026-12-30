@@ -1,0 +1,6 @@
+{
+  "identifier": "default",
+  "description": "SampleTrace 창의 권한",
+  "windows": ["main"],
+  "permissions": ["core:default", "core:window:allow-set-title", "dialog:default"]
+}
