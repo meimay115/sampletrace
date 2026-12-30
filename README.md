@@ -83,6 +83,10 @@ cargo test -p sampletrace-core --features testkit
 
 The code comments are in Korean.
 
+## License
+
+SampleTrace's own code is under the [MIT License](LICENSE). ffmpeg, x264, the fonts and the libraries below keep their own licenses.
+
 ## Third-party software
 
 - **ffmpeg 6.1.1 and x264** are in the release zips under the GPL, version 2 or later. SampleTrace runs ffmpeg as a separate program. The source code is in `ffmpeg-source.zip` on the release page, and `ffmpeg-build.sh` is the script that built it.

@@ -184,6 +184,10 @@ npx tauri build --no-bundle
 - 창 없이 쓰는 `sampletrace-cli`도 있습니다: `cargo run --release -p sampletrace-cli -- 곡.zip`
 - 시험: `cargo test -p sampletrace-core --features testkit`. 만든 시험 곡은 `cargo run -p sampletrace-core --features testkit --example make_test_song -- 폴더`
 
+## 라이선스
+
+SampleTrace의 코드는 [MIT 라이선스](LICENSE)입니다. 아래의 ffmpeg, x264, 글꼴, 라이브러리는 저마다의 라이선스를 그대로 따릅니다.
+
 ## 함께 든 것의 라이선스
 
 - **ffmpeg 6.1.1과 x264:** GPL 2 이상. 따로 켜지는 프로그램으로만 부릅니다. 전문은 `COPYING.GPLv2`, 만든 방법은 `ffmpeg-build.sh`에, 원본 소스는 `ffmpeg-source.zip`에 있습니다(우분투 24.04의 ffmpeg 6.1.1-3ubuntu5, x264 0.164.3108, zlib 1.3 원본 소스를 고치지 않고 씀).
